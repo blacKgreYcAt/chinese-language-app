@@ -1,0 +1,918 @@
+{
+  "semester": "4下",
+  "grade": "4-2",
+  "lessons": [
+    {
+      "lessonId": 1,
+      "title": "一束鮮花",
+      "confusingWords": [
+        {
+          "questionId": "cw1-1",
+          "question": "爸爸的___很美麗。",
+          "blank": "___",
+          "options": ["束", "刺", "速"],
+          "correctAnswer": "束",
+          "explanation": "「束」表示成束的量詞，用來形容一群花或東西。「刺」是尖端；「速」是快速。"
+        },
+        {
+          "questionId": "cw1-2",
+          "question": "老師用___的眼光看著我。",
+          "blank": "___",
+          "options": ["溫柔", "溫和", "溫暖"],
+          "correctAnswer": "溫柔",
+          "explanation": "「溫柔」形容態度溫和親切。「溫和」是溫度適中；「溫暖」是溫度高。"
+        },
+        {
+          "questionId": "cw1-3",
+          "question": "他___地說出了秘密。",
+          "blank": "___",
+          "options": ["竟然", "居然", "忽然"],
+          "correctAnswer": "竟然",
+          "explanation": "「竟然」和「居然」都表示出乎意料，但「竟然」更強調驚訝。「忽然」表示突然。"
+        }
+      ],
+      "idioms": [
+        {
+          "questionId": "idiom1-1",
+          "idiom": "煥然一新",
+          "explanation": "形容呈現嶄新的面貌，改變得很徹底。",
+          "example": "經過整修後，老房子___，真是美麗極了。",
+          "exampleAnswer": "煥然一新",
+          "questionType": "fill"
+        },
+        {
+          "questionId": "idiom1-2",
+          "idiom": "面面俱到",
+          "explanation": "每一個方面都照顧到；考慮得很周密。",
+          "example": "好的老師課堂設計___，讓每位學生都能學到東西。",
+          "exampleAnswer": "面面俱到",
+          "questionType": "fill"
+        },
+        {
+          "questionId": "idiom1-3",
+          "idiom": "與其…不如…",
+          "explanation": "表達比較兩種情況，認為後者更好。",
+          "example": "___在旁邊抱怨，___自己動手改變現狀。",
+          "exampleAnswer": "與其…不如…",
+          "questionType": "fill"
+        }
+      ],
+      "sentences": [
+        {
+          "questionId": "sent1-1",
+          "pattern": "與其…不如…",
+          "question": "排列順序：與其…不如…",
+          "parts": ["與其", "在旁邊抱怨", "不如", "自己動手", "改變現狀"],
+          "correctOrder": ["與其", "在旁邊抱怨", "不如", "自己動手", "改變現狀"],
+          "correctSentence": "與其在旁邊抱怨，不如自己動手改變現狀。",
+          "explanation": "這個句型用來表達比較兩種行為方式，強調後者更有建設性。"
+        },
+        {
+          "questionId": "sent1-2",
+          "pattern": "只有…才…",
+          "question": "排列順序：只有…才…",
+          "parts": ["只有", "努力讀書", "才能", "考上好學校", "實現夢想"],
+          "correctOrder": ["只有", "努力讀書", "才能", "考上好學校", "實現夢想"],
+          "correctSentence": "只有努力讀書，才能考上好學校，實現夢想。",
+          "explanation": "這個句型表示唯一的條件和必然的結果。"
+        }
+      ]
+    },
+    {
+      "lessonId": 2,
+      "title": "花園裡有一個問號",
+      "confusingWords": [
+        {
+          "questionId": "cw2-1",
+          "question": "小花___地走進花園。",
+          "blank": "___",
+          "options": ["輕輕", "輕輕地", "輕"],
+          "correctAnswer": "輕輕地",
+          "explanation": "副詞修飾動詞時，應該用「輕輕地」的形式。"
+        },
+        {
+          "questionId": "cw2-2",
+          "question": "媽媽___我講故事。",
+          "blank": "___",
+          "options": ["給", "向", "替"],
+          "correctAnswer": "向",
+          "explanation": "「向」表示對著某人說話；「給」表示給予；「替」表示代替。"
+        },
+        {
+          "questionId": "cw2-3",
+          "question": "花園裡的景色___美麗。",
+          "blank": "___",
+          "options": ["格外", "特別", "非常"],
+          "correctAnswer": "格外",
+          "explanation": "「格外」強調超出尋常；「特別」表示特殊；「非常」是通用的程度詞。"
+        }
+      ],
+      "idioms": [
+        {
+          "questionId": "idiom2-1",
+          "idiom": "千奇百怪",
+          "explanation": "形容各種各樣奇怪的事物；非常奇特。",
+          "example": "花園裡有___的植物，讓人大開眼界。",
+          "exampleAnswer": "千奇百怪",
+          "questionType": "fill"
+        },
+        {
+          "questionId": "idiom2-2",
+          "idiom": "神奇",
+          "explanation": "超乎尋常的；具有魔法般的效果。",
+          "example": "這個問號的出現真是___，讓我們開始思考。",
+          "exampleAnswer": "神奇",
+          "questionType": "fill"
+        },
+        {
+          "questionId": "idiom2-3",
+          "idiom": "因為…所以…",
+          "explanation": "表達原因與結果的關係。",
+          "example": "___花園很美，___小花喜歡在裡面散步。",
+          "exampleAnswer": "因為…所以…",
+          "questionType": "fill"
+        }
+      ],
+      "sentences": [
+        {
+          "questionId": "sent2-1",
+          "pattern": "因為…所以…",
+          "question": "排列順序：因為…所以…",
+          "parts": ["因為", "這朵花很特殊", "所以", "小花", "想要仔細觀察它"],
+          "correctOrder": ["因為", "這朵花很特殊", "所以", "小花", "想要仔細觀察它"],
+          "correctSentence": "因為這朵花很特殊，所以小花想要仔細觀察它。",
+          "explanation": "這個句型清楚地表達事物發展的因果關係。"
+        },
+        {
+          "questionId": "sent2-2",
+          "pattern": "不但…而且…",
+          "question": "排列順序：不但…而且…",
+          "parts": ["不但", "花很美", "而且", "香氣", "迷人"],
+          "correctOrder": ["不但", "花很美", "而且", "香氣", "迷人"],
+          "correctSentence": "不但花很美，而且香氣迷人。",
+          "explanation": "這個句型用來表達進一步加強的兩個事實。"
+        }
+      ]
+    },
+    {
+      "lessonId": 3,
+      "title": "龜兔賽跑",
+      "confusingWords": [
+        {
+          "questionId": "cw3-1",
+          "question": "兔子___地跑過森林。",
+          "blank": "___",
+          "options": ["飛速", "飛快", "迅速"],
+          "correctAnswer": "飛快",
+          "explanation": "「飛快」常用來形容跑動速度；「飛速」用於抽象概念；「迅速」較為正式。"
+        },
+        {
+          "questionId": "cw3-2",
+          "question": "烏龜___地爬行。",
+          "blank": "___",
+          "options": ["緩緩", "慢慢", "漸漸"],
+          "correctAnswer": "緩緩",
+          "explanation": "「緩緩」表示緩慢但穩定；「慢慢」較口語；「漸漸」表示逐漸變化。"
+        },
+        {
+          "questionId": "cw3-3",
+          "question": "勝負已經___。",
+          "blank": "___",
+          "options": ["決定", "決定了", "定了"],
+          "correctAnswer": "決定了",
+          "explanation": "完成式應該用「決定了」；「決定」是原形；「定了」不夠正式。"
+        }
+      ],
+      "idioms": [
+        {
+          "questionId": "idiom3-1",
+          "idiom": "龜兔賽跑",
+          "explanation": "比喻聰慧者不努力反而被勤奮者超越。",
+          "example": "這故事告訴我們___的道理。",
+          "exampleAnswer": "龜兔賽跑",
+          "questionType": "fill"
+        },
+        {
+          "questionId": "idiom3-2",
+          "idiom": "堅持不懈",
+          "explanation": "形容做事持續用力，不放棄。",
+          "example": "烏龜___地跑步，最後贏得了比賽。",
+          "exampleAnswer": "堅持不懈",
+          "questionType": "fill"
+        },
+        {
+          "questionId": "idiom3-3",
+          "idiom": "因為…所以…",
+          "explanation": "表達原因與結果。",
+          "example": "___兔子太驕傲，___最後輸掉了比賽。",
+          "exampleAnswer": "因為…所以…",
+          "questionType": "fill"
+        }
+      ],
+      "sentences": [
+        {
+          "questionId": "sent3-1",
+          "pattern": "雖然…但是…",
+          "question": "排列順序：雖然…但是…",
+          "parts": ["雖然", "烏龜動作慢", "但是", "他堅持不放棄", "終於獲得勝利"],
+          "correctOrder": ["雖然", "烏龜動作慢", "但是", "他堅持不放棄", "終於獲得勝利"],
+          "correctSentence": "雖然烏龜動作慢，但是他堅持不放棄，終於獲得勝利。",
+          "explanation": "這個句型用來表達尊管有困難，仍然取得成功。"
+        },
+        {
+          "questionId": "sent3-2",
+          "pattern": "既…又…",
+          "question": "排列順序：既…又…",
+          "parts": ["既", "要", "又要", "又快", "又要有力"],
+          "correctOrder": ["既", "要", "又要", "又快", "又要有力"],
+          "correctSentence": "跑步既要快，又要有力。",
+          "explanation": "這個句型表達同時具備的兩個條件。"
+        }
+      ]
+    },
+    {
+      "lessonId": 4,
+      "title": "手指頭的故事",
+      "confusingWords": [
+        {
+          "questionId": "cw4-1",
+          "question": "五根手指___在一起。",
+          "blank": "___",
+          "options": ["連", "連接", "連在"],
+          "correctAnswer": "連在",
+          "explanation": "「連在」表示緊密相連；「連」和「連接」都缺少完整性。"
+        },
+        {
+          "questionId": "cw4-2",
+          "question": "每根手指都有___的作用。",
+          "blank": "___",
+          "options": ["不同", "各不相同", "有不同"],
+          "correctAnswer": "不同",
+          "explanation": "「不同」是形容詞，直接修飾名詞；其他選項冗長。"
+        },
+        {
+          "questionId": "cw4-3",
+          "question": "他們互相___，共同工作。",
+          "blank": "___",
+          "options": ["配合", "協助", "幫助"],
+          "correctAnswer": "配合",
+          "explanation": "「配合」表示合作並調和；「協助」和「幫助」強調單向的支援。"
+        }
+      ],
+      "idioms": [
+        {
+          "questionId": "idiom4-1",
+          "idiom": "十指連心",
+          "explanation": "比喻骨肉至親之間的感情，或事物間的密切關係。",
+          "example": "五根手指___，沒有一根是多餘的。",
+          "exampleAnswer": "十指連心",
+          "questionType": "fill"
+        },
+        {
+          "questionId": "idiom4-2",
+          "idiom": "團結力量大",
+          "explanation": "形容眾人同心協力，力量就很強大。",
+          "example": "這個故事教我們___的道理。",
+          "exampleAnswer": "團結力量大",
+          "questionType": "fill"
+        },
+        {
+          "questionId": "idiom4-3",
+          "idiom": "缺一不可",
+          "explanation": "少一樣就不行，個個都必需。",
+          "example": "五根手指各司其職，___。",
+          "exampleAnswer": "缺一不可",
+          "questionType": "fill"
+        }
+      ],
+      "sentences": [
+        {
+          "questionId": "sent4-1",
+          "pattern": "雖然…但是…",
+          "question": "排列順序：雖然…但是…",
+          "parts": ["雖然", "五根手指功能不同", "但是", "他們密切配合", "發揮最大力量"],
+          "correctOrder": ["雖然", "五根手指功能不同", "但是", "他們密切配合", "發揮最大力量"],
+          "correctSentence": "雖然五根手指功能不同，但是他們密切配合，發揮最大力量。",
+          "explanation": "縱使有差異，但透過合作仍能發揮力量。"
+        },
+        {
+          "questionId": "sent4-2",
+          "pattern": "與其…不如…",
+          "question": "排列順序：與其…不如…",
+          "parts": ["與其", "各自分散", "不如", "團結合作", "完成大事"],
+          "correctOrder": ["與其", "各自分散", "不如", "團結合作", "完成大事"],
+          "correctSentence": "與其各自分散，不如團結合作完成大事。",
+          "explanation": "強調合作比分散更有效。"
+        }
+      ]
+    },
+    {
+      "lessonId": 5,
+      "title": "老鷹與小鷹",
+      "confusingWords": [
+        {
+          "questionId": "cw5-1",
+          "question": "小鷹___著母鷹學習飛行。",
+          "blank": "___",
+          "options": ["跟", "跟隨", "跟著"],
+          "correctAnswer": "跟著",
+          "explanation": "「跟著」表示追隨並模仿；「跟」和「跟隨」在此不適當。"
+        },
+        {
+          "questionId": "cw5-2",
+          "question": "母鷹___小鷹一次次嘗試。",
+          "blank": "___",
+          "options": ["看著", "看", "眼看著"],
+          "correctAnswer": "看著",
+          "explanation": "「看著」表示一邊看一邊做其他動作；「看」太簡單；「眼看著」表示眼睜睜看著。"
+        },
+        {
+          "questionId": "cw5-3",
+          "question": "經過多次___，小鷹終於學會了飛行。",
+          "blank": "___",
+          "options": ["練習", "實踐", "嘗試"],
+          "correctAnswer": "嘗試",
+          "explanation": "「嘗試」強調第一次或多次嘗試；「練習」是重複的訓練；「實踐」強調實行。"
+        }
+      ],
+      "idioms": [
+        {
+          "questionId": "idiom5-1",
+          "idiom": "展翅高飛",
+          "explanation": "比喻人有了能力後開始施展，或事業開始發展。",
+          "example": "小鷹學會飛行後，可以___到廣闊的天空。",
+          "exampleAnswer": "展翅高飛",
+          "questionType": "fill"
+        },
+        {
+          "questionId": "idiom5-2",
+          "idiom": "勇敢面對",
+          "explanation": "用勇氣去對待困難或挑戰。",
+          "example": "要___每一個學習的挑戰。",
+          "exampleAnswer": "勇敢面對",
+          "questionType": "fill"
+        },
+        {
+          "questionId": "idiom5-3",
+          "idiom": "循序漸進",
+          "explanation": "按照順序逐步進行，不能急功近利。",
+          "example": "學習新技能應該___，一步步走向成功。",
+          "exampleAnswer": "循序漸進",
+          "questionType": "fill"
+        }
+      ],
+      "sentences": [
+        {
+          "questionId": "sent5-1",
+          "pattern": "先…再…最後…",
+          "question": "排列順序：先…再…最後…",
+          "parts": ["先", "從樹上跳下來", "再", "展開雙翅拍動", "最後", "飛向高空"],
+          "correctOrder": ["先", "從樹上跳下來", "再", "展開雙翅拍動", "最後", "飛向高空"],
+          "correctSentence": "先從樹上跳下來，再展開雙翅拍動，最後飛向高空。",
+          "explanation": "這個句型清楚呈現事件發生的順序。"
+        },
+        {
+          "questionId": "sent5-2",
+          "pattern": "只有…才…",
+          "question": "排列順序：只有…才…",
+          "parts": ["只有", "不斷嘗試", "才能", "掌握", "飛行的技巧"],
+          "correctOrder": ["只有", "不斷嘗試", "才能", "掌握", "飛行的技巧"],
+          "correctSentence": "只有不斷嘗試，才能掌握飛行的技巧。",
+          "explanation": "強調努力與成果的必然關係。"
+        }
+      ]
+    },
+    {
+      "lessonId": 6,
+      "title": "世界最長的河",
+      "confusingWords": [
+        {
+          "questionId": "cw6-1",
+          "question": "尼羅河___非洲大陸。",
+          "blank": "___",
+          "options": ["流經", "經過", "通過"],
+          "correctAnswer": "流經",
+          "explanation": "「流經」特指水流通過；「經過」和「通過」較為通用。"
+        },
+        {
+          "questionId": "cw6-2",
+          "question": "河水___地從山區流向平原。",
+          "blank": "___",
+          "options": ["緩緩", "漸漸", "慢慢"],
+          "correctAnswer": "緩緩",
+          "explanation": "「緩緩」形容水流緩慢而穩定；「漸漸」和「慢慢」較為一般。"
+        },
+        {
+          "questionId": "cw6-3",
+          "question": "尼羅河對沿岸居民有___的影響。",
+          "blank": "___",
+          "options": ["深遠", "深深", "深刻"],
+          "correctAnswer": "深遠",
+          "explanation": "「深遠」表示影響程度深且範圍廣；「深深」是程度詞；「深刻」表示印象深。"
+        }
+      ],
+      "idioms": [
+        {
+          "questionId": "idiom6-1",
+          "idiom": "源遠流長",
+          "explanation": "形容歷史悠久，淵源深遠。",
+          "example": "尼羅河文明___，影響了世界歷史。",
+          "exampleAnswer": "源遠流長",
+          "questionType": "fill"
+        },
+        {
+          "questionId": "idiom6-2",
+          "idiom": "千里迢迢",
+          "explanation": "形容路途遠遠的，費時勞力。",
+          "example": "尼羅河___地流向大海。",
+          "exampleAnswer": "千里迢迢",
+          "questionType": "fill"
+        },
+        {
+          "questionId": "idiom6-3",
+          "idiom": "灌溉農田",
+          "explanation": "用水澆灌農作物。",
+          "example": "這條河___，養育了許多人民。",
+          "exampleAnswer": "灌溉農田",
+          "questionType": "fill"
+        }
+      ],
+      "sentences": [
+        {
+          "questionId": "sent6-1",
+          "pattern": "從…到…",
+          "question": "排列順序：從…到…",
+          "parts": ["從", "山區的源頭", "到", "廣闊的三角洲", "尼羅河流經數千公里"],
+          "correctOrder": ["從", "山區的源頭", "到", "廣闊的三角洲", "尼羅河流經數千公里"],
+          "correctSentence": "從山區的源頭到廣闊的三角洲，尼羅河流經數千公里。",
+          "explanation": "這個句型表達起點到終點的地理位置關係。"
+        },
+        {
+          "questionId": "sent6-2",
+          "pattern": "不但…而且…",
+          "question": "排列順序：不但…而且…",
+          "parts": ["不但", "提供飲用水", "而且", "灌溉農田", "是埃及的生命線"],
+          "correctOrder": ["不但", "提供飲用水", "而且", "灌溉農田", "是埃及的生命線"],
+          "correctSentence": "不但提供飲用水，而且灌溉農田，是埃及的生命線。",
+          "explanation": "強調河流多重的重要功能。"
+        }
+      ]
+    },
+    {
+      "lessonId": 7,
+      "title": "住在樹上的動物",
+      "confusingWords": [
+        {
+          "questionId": "cw7-1",
+          "question": "猴子___在樹枝上盪來盪去。",
+          "blank": "___",
+          "options": ["晃", "晃晃悠悠", "搖搖晃晃"],
+          "correctAnswer": "晃晃悠悠",
+          "explanation": "「晃晃悠悠」形容動作搖晃不穩；「晃」和「搖搖晃晃」不夠貼切。"
+        },
+        {
+          "questionId": "cw7-2",
+          "question": "樹袋熊___抱著樹幹睡覺。",
+          "blank": "___",
+          "options": ["緊緊地", "牢固地", "緊"],
+          "correctAnswer": "緊緊地",
+          "explanation": "「緊緊地」形容程度深；「牢固地」通常不用於描寫抱的動作；「緊」不夠完整。"
+        },
+        {
+          "questionId": "cw7-3",
+          "question": "許多鳥類在樹上___。",
+          "blank": "___",
+          "options": ["築巢", "做窩", "搭窩"],
+          "correctAnswer": "築巢",
+          "explanation": "「築巢」是正式用語，表示鳥類築建巢穴；「做窩」和「搭窩」較不正式。"
+        }
+      ],
+      "idioms": [
+        {
+          "questionId": "idiom7-1",
+          "idiom": "生活習性",
+          "explanation": "動物在長期生活中養成的行為方式。",
+          "example": "了解各種動物的___有助於保護它們。",
+          "exampleAnswer": "生活習性",
+          "questionType": "fill"
+        },
+        {
+          "questionId": "idiom7-2",
+          "idiom": "各得其所",
+          "explanation": "每個事物都各自得到合適的地位。",
+          "example": "每種樹上的動物都___，和諧共生。",
+          "exampleAnswer": "各得其所",
+          "questionType": "fill"
+        },
+        {
+          "questionId": "idiom7-3",
+          "idiom": "棲息",
+          "explanation": "動物停留、居住在某個地方。",
+          "example": "許多動物___在森林裡。",
+          "exampleAnswer": "棲息",
+          "questionType": "fill"
+        }
+      ],
+      "sentences": [
+        {
+          "questionId": "sent7-1",
+          "pattern": "因為…所以…",
+          "question": "排列順序：因為…所以…",
+          "parts": ["因為", "樹上有充足的食物", "所以", "許多動物", "選擇在樹上生活"],
+          "correctOrder": ["因為", "樹上有充足的食物", "所以", "許多動物", "選擇在樹上生活"],
+          "correctSentence": "因為樹上有充足的食物，所以許多動物選擇在樹上生活。",
+          "explanation": "說明動物樹棲的原因。"
+        },
+        {
+          "questionId": "sent7-2",
+          "pattern": "既…又…",
+          "question": "排列順序：既…又…",
+          "parts": ["既", "安全隱蔽", "又", "食物豐富", "樹上是理想的家園"],
+          "correctOrder": ["既", "安全隱蔽", "又", "食物豐富", "樹上是理想的家園"],
+          "correctSentence": "既安全隱蔽，又食物豐富，樹上是理想的家園。",
+          "explanation": "陳述樹上作為棲息地的多項優點。"
+        }
+      ]
+    },
+    {
+      "lessonId": 8,
+      "title": "飛天夢",
+      "confusingWords": [
+        {
+          "questionId": "cw8-1",
+          "question": "人類___著美妙的飛行夢想。",
+          "blank": "___",
+          "options": ["帶著", "懷著", "提著"],
+          "correctAnswer": "懷著",
+          "explanation": "「懷著」表示心中持有某種感受或想法；「帶著」和「提著」不適合。"
+        },
+        {
+          "questionId": "cw8-2",
+          "question": "飛機___了人類飛行的夢想。",
+          "blank": "___",
+          "options": ["實現", "完成", "達成"],
+          "correctAnswer": "實現",
+          "explanation": "「實現」特別用於使夢想、理想成為現實；「完成」和「達成」較為一般。"
+        },
+        {
+          "questionId": "cw8-3",
+          "question": "科學家___地研究飛行的秘密。",
+          "blank": "___",
+          "options": ["不停", "不斷", "持續"],
+          "correctAnswer": "不斷",
+          "explanation": "「不斷」最常用於形容重複的動作；「不停」表示沒有停止；「持續」較正式。"
+        }
+      ],
+      "idioms": [
+        {
+          "questionId": "idiom8-1",
+          "idiom": "夢想成真",
+          "explanation": "長期的願望最終得以實現。",
+          "example": "經過多年努力，人類___了飛行的願望。",
+          "exampleAnswer": "夢想成真",
+          "questionType": "fill"
+        },
+        {
+          "questionId": "idiom8-2",
+          "idiom": "百聞不如一見",
+          "explanation": "聽再多次都不如親眼看見。",
+          "example": "___，親身體驗飛行才知道多麼奇妙。",
+          "exampleAnswer": "百聞不如一見",
+          "questionType": "fill"
+        },
+        {
+          "questionId": "idiom8-3",
+          "idiom": "發奮圖強",
+          "explanation": "奮力向上，努力求進步。",
+          "example": "人類___，終於掌握了飛行技術。",
+          "exampleAnswer": "發奮圖強",
+          "questionType": "fill"
+        }
+      ],
+      "sentences": [
+        {
+          "questionId": "sent8-1",
+          "pattern": "從…到…",
+          "question": "排列順序：從…到…",
+          "parts": ["從", "古人幻想飛行", "到", "現代航空技術", "人類實現了飛天夢"],
+          "correctOrder": ["從", "古人幻想飛行", "到", "現代航空技術", "人類實現了飛天夢"],
+          "correctSentence": "從古人幻想飛行到現代航空技術，人類實現了飛天夢。",
+          "explanation": "展示從古至今的進展過程。"
+        },
+        {
+          "questionId": "sent8-2",
+          "pattern": "不但…而且…",
+          "question": "排列順序：不但…而且…",
+          "parts": ["不但", "讓人類看見世界", "而且", "改變了", "人類的生活方式"],
+          "correctOrder": ["不但", "讓人類看見世界", "而且", "改變了", "人類的生活方式"],
+          "correctSentence": "不但讓人類看見世界，而且改變了人類的生活方式。",
+          "explanation": "說明飛行技術的深遠影響。"
+        }
+      ]
+    },
+    {
+      "lessonId": 9,
+      "title": "石頭變成了什麼",
+      "confusingWords": [
+        {
+          "questionId": "cw9-1",
+          "question": "小孩子用石頭___城堡。",
+          "blank": "___",
+          "options": ["砌", "堆", "堆砌"],
+          "correctAnswer": "堆砌",
+          "explanation": "「堆砌」表示用許多小東西堆成大東西；「砌」和「堆」各自表義不完整。"
+        },
+        {
+          "questionId": "cw9-2",
+          "question": "他的想像力___無限。",
+          "blank": "___",
+          "options": ["是", "顯得", "很"],
+          "correctAnswer": "顯得",
+          "explanation": "「顯得」強調通過外在表現看出內在；「是」太直白；「很」不夠恰當。"
+        },
+        {
+          "questionId": "cw9-3",
+          "question": "石頭在他手中___新生命。",
+          "blank": "___",
+          "options": ["獲得", "得到", "有了"],
+          "correctAnswer": "獲得",
+          "explanation": "「獲得」表示通過努力或創意而得；「得到」和「有了」較一般。"
+        }
+      ],
+      "idioms": [
+        {
+          "questionId": "idiom9-1",
+          "idiom": "天馬行空",
+          "explanation": "想像力豐富，思想不受拘束。",
+          "example": "小孩子___的想像力，能把石頭變成各種東西。",
+          "exampleAnswer": "天馬行空",
+          "questionType": "fill"
+        },
+        {
+          "questionId": "idiom9-2",
+          "idiom": "廢物利用",
+          "explanation": "將廢棄的東西加以利用。",
+          "example": "用舊石頭創造藝術就是___。",
+          "exampleAnswer": "廢物利用",
+          "questionType": "fill"
+        },
+        {
+          "questionId": "idiom9-3",
+          "idiom": "創意",
+          "explanation": "獨特新穎的想法和做法。",
+          "example": "這個作品展現了___的力量。",
+          "exampleAnswer": "創意",
+          "questionType": "fill"
+        }
+      ],
+      "sentences": [
+        {
+          "questionId": "sent9-1",
+          "pattern": "只有…才…",
+          "question": "排列順序：只有…才…",
+          "parts": ["只有", "發揮想像力", "才能", "把普通的石頭", "變成藝術作品"],
+          "correctOrder": ["只有", "發揮想像力", "才能", "把普通的石頭", "變成藝術作品"],
+          "correctSentence": "只有發揮想像力，才能把普通的石頭變成藝術作品。",
+          "explanation": "強調創意對創作的必要性。"
+        },
+        {
+          "questionId": "sent9-2",
+          "pattern": "與其…不如…",
+          "question": "排列順序：與其…不如…",
+          "parts": ["與其", "丟棄舊物", "不如", "發揮創意", "變廢為寶"],
+          "correctOrder": ["與其", "丟棄舊物", "不如", "發揮創意", "變廢為寶"],
+          "correctSentence": "與其丟棄舊物，不如發揮創意變廢為寶。",
+          "explanation": "鼓勵廢物利用和創新思維。"
+        }
+      ]
+    },
+    {
+      "lessonId": 10,
+      "title": "掌聲響起來",
+      "confusingWords": [
+        {
+          "questionId": "cw10-1",
+          "question": "小英___地走上舞台。",
+          "blank": "___",
+          "options": ["踉踉蹌蹌", "搖搖晃晃", "跌跌撞撞"],
+          "correctAnswer": "踉踉蹌蹌",
+          "explanation": "「踉踉蹌蹌」特別形容走路不穩，可能摔跤的樣子；其他詞語不夠貼切。"
+        },
+        {
+          "questionId": "cw10-2",
+          "question": "掌聲___全場。",
+          "blank": "___",
+          "options": ["充滿", "充斥", "填滿"],
+          "correctAnswer": "充滿",
+          "explanation": "「充滿」最適合表示聲音充滿空間；「充斥」帶有負面含義；「填滿」較不適合。"
+        },
+        {
+          "questionId": "cw10-3",
+          "question": "她因為表現優異而___獲得掌聲。",
+          "blank": "___",
+          "options": ["理應", "應該", "當然"],
+          "correctAnswer": "理應",
+          "explanation": "「理應」表示按理應該如此；「應該」較通用；「當然」較口語化。"
+        }
+      ],
+      "idioms": [
+        {
+          "questionId": "idiom10-1",
+          "idiom": "掌聲如雷",
+          "explanation": "掌聲很大，像雷聲一樣響亮。",
+          "example": "當小英完成表演時，___響遍整個禮堂。",
+          "exampleAnswer": "掌聲如雷",
+          "questionType": "fill"
+        },
+        {
+          "questionId": "idiom10-2",
+          "idiom": "勇氣可嘉",
+          "explanation": "用勇氣去面對困難，這種精神值得表揚。",
+          "example": "小英克服困難的___值得我們學習。",
+          "exampleAnswer": "勇氣可嘉",
+          "questionType": "fill"
+        },
+        {
+          "questionId": "idiom10-3",
+          "idiom": "掌聲代表肯定",
+          "explanation": "通過掌聲表達贊賞和認可。",
+          "example": "___是對表演者最好的鼓勵。",
+          "exampleAnswer": "掌聲代表肯定",
+          "questionType": "fill"
+        }
+      ],
+      "sentences": [
+        {
+          "questionId": "sent10-1",
+          "pattern": "雖然…但是…",
+          "question": "排列順序：雖然…但是…",
+          "parts": ["雖然", "小英身體有缺陷", "但是", "她勇敢地表演", "獲得掌聲"],
+          "correctOrder": ["雖然", "小英身體有缺陷", "但是", "她勇敢地表演", "獲得掌聲"],
+          "correctSentence": "雖然小英身體有缺陷，但是她勇敢地表演，獲得掌聲。",
+          "explanation": "說明無論困難如何，勇氣都值得肯定。"
+        },
+        {
+          "questionId": "sent10-2",
+          "pattern": "正因為…所以…",
+          "question": "排列順序：正因為…所以…",
+          "parts": ["正因為", "她不放棄", "所以", "贏得了", "全場的掌聲"],
+          "correctOrder": ["正因為", "她不放棄", "所以", "贏得了", "全場的掌聲"],
+          "correctSentence": "正因為她不放棄，所以贏得了全場的掌聲。",
+          "explanation": "強調堅持與成功的因果關係。"
+        }
+      ]
+    },
+    {
+      "lessonId": 11,
+      "title": "找春天",
+      "confusingWords": [
+        {
+          "questionId": "cw11-1",
+          "question": "春天的花朵___鮮豔。",
+          "blank": "___",
+          "options": ["分外", "特別", "格外"],
+          "correctAnswer": "分外",
+          "explanation": "「分外」強調比平常更顯著；「特別」和「格外」較為一般。"
+        },
+        {
+          "questionId": "cw11-2",
+          "question": "柳樹___發出新芽。",
+          "blank": "___",
+          "options": ["開始", "漸漸", "突然"],
+          "correctAnswer": "漸漸",
+          "explanation": "「漸漸」表示逐漸過程，適合春天的自然節奏；「開始」太突兀；「突然」不符合。"
+        },
+        {
+          "questionId": "cw11-3",
+          "question": "春風___著我們的臉頰。",
+          "blank": "___",
+          "options": ["拂", "吹", "擾"],
+          "correctAnswer": "拂",
+          "explanation": "「拂」表示輕輕地接觸，最適合春風；「吹」較有力；「擾」有騷擾的意思。"
+        }
+      ],
+      "idioms": [
+        {
+          "questionId": "idiom11-1",
+          "idiom": "尋找春天",
+          "explanation": "去發現和體驗春天的美好。",
+          "example": "我們___，感受季節的變化。",
+          "exampleAnswer": "尋找春天",
+          "questionType": "fill"
+        },
+        {
+          "questionId": "idiom11-2",
+          "idiom": "春暖花開",
+          "explanation": "春天氣候溫暖，花朵盛開，比喻美好時光。",
+          "example": "___的季節，萬物復甦。",
+          "exampleAnswer": "春暖花開",
+          "questionType": "fill"
+        },
+        {
+          "questionId": "idiom11-3",
+          "idiom": "生機勃勃",
+          "explanation": "充滿生命力，生氣蓬勃。",
+          "example": "春天的大自然___，生命力旺盛。",
+          "exampleAnswer": "生機勃勃",
+          "questionType": "fill"
+        }
+      ],
+      "sentences": [
+        {
+          "questionId": "sent11-1",
+          "pattern": "無論…都…",
+          "question": "排列順序：無論…都…",
+          "parts": ["無論", "在山野或城市", "都能", "找到春天", "的蹤跡"],
+          "correctOrder": ["無論", "在山野或城市", "都能", "找到春天", "的蹤跡"],
+          "correctSentence": "無論在山野或城市，都能找到春天的蹤跡。",
+          "explanation": "表達春天無處不在的普遍性。"
+        },
+        {
+          "questionId": "sent11-2",
+          "pattern": "越…越…",
+          "question": "排列順序：越…越…",
+          "parts": ["越", "仔細觀察", "越", "能發現", "春天的奧秘"],
+          "correctOrder": ["越", "仔細觀察", "越", "能發現", "春天的奧秘"],
+          "correctSentence": "越仔細觀察，越能發現春天的奧秘。",
+          "explanation": "說明觀察力與發現的正相關性。"
+        }
+      ]
+    },
+    {
+      "lessonId": 12,
+      "title": "孩子的心",
+      "confusingWords": [
+        {
+          "questionId": "cw12-1",
+          "question": "孩子___純真無邪。",
+          "blank": "___",
+          "options": ["的心", "們的心", "心"],
+          "correctAnswer": "的心",
+          "explanation": "「孩子的心」是完整的名詞短語；其他選項不夠恰當。"
+        },
+        {
+          "questionId": "cw12-2",
+          "question": "她___著對世界的好奇心。",
+          "blank": "___",
+          "options": ["有著", "懷著", "帶著"],
+          "correctAnswer": "懷著",
+          "explanation": "「懷著」特別用於內心的情感和想法；「有著」較一般；「帶著」較少用。"
+        },
+        {
+          "questionId": "cw12-3",
+          "question": "純真的心靈___被污染。",
+          "blank": "___",
+          "options": ["不應該", "不要", "不可"],
+          "correctAnswer": "不可",
+          "explanation": "「不可」表示絕對禁止；「不應該」較為溫和；「不要」較直率。"
+        }
+      ],
+      "idioms": [
+        {
+          "questionId": "idiom12-1",
+          "idiom": "純真無邪",
+          "explanation": "單純清白，沒有虛假或邪惡。",
+          "example": "孩子的心靈___，應該被好好保護。",
+          "exampleAnswer": "純真無邪",
+          "questionType": "fill"
+        },
+        {
+          "questionId": "idiom12-2",
+          "idiom": "童心未泯",
+          "explanation": "成年後仍保持孩子時代的純真性格。",
+          "example": "即使長大，我們也應該保持___的精神。",
+          "exampleAnswer": "童心未泯",
+          "questionType": "fill"
+        },
+        {
+          "questionId": "idiom12-3",
+          "idiom": "珍惜",
+          "explanation": "看重、愛惜，不願失去。",
+          "example": "我們應該___孩子的純真。",
+          "exampleAnswer": "珍惜",
+          "questionType": "fill"
+        }
+      ],
+      "sentences": [
+        {
+          "questionId": "sent12-1",
+          "pattern": "無論…都…",
+          "question": "排列順序：無論…都…",
+          "parts": ["無論", "環境如何變化", "都應該", "保留", "孩子的純真心靈"],
+          "correctOrder": ["無論", "環境如何變化", "都應該", "保留", "孩子的純真心靈"],
+          "correctSentence": "無論環境如何變化，都應該保留孩子的純真心靈。",
+          "explanation": "強調無條件地保護孩子的純真。"
+        },
+        {
+          "questionId": "sent12-2",
+          "pattern": "只有…才…",
+          "question": "排列順序：只有…才…",
+          "parts": ["只有", "保護孩子的純真", "才能", "讓他們健康成長", "成為更好的人"],
+          "correctOrder": ["只有", "保護孩子的純真", "才能", "讓他們健康成長", "成為更好的人"],
+          "correctSentence": "只有保護孩子的純真，才能讓他們健康成長，成為更好的人。",
+          "explanation": "說明保護純真對成長的重要性。"
+        }
+      ]
+    }
+  ]
+}
