@@ -24,11 +24,11 @@
         },
         {
           "questionId": "cw1-3",
-          "question": "他___地說出了秘密。",
+          "question": "他___說出了秘密。",
           "blank": "___",
           "options": ["竟然", "居然", "忽然"],
           "correctAnswer": "竟然",
-          "explanation": "「竟然」和「居然」都表示出乎意料，但「竟然」更強調驚訝。「忽然」表示突然。"
+          "explanation": "「竟然」表示出乎意料，強調驚訝。「居然」也表示意外，但較常用於不可能的事。「忽然」表示突然。"
         }
       ],
       "idioms": [
@@ -88,15 +88,15 @@
           "blank": "___",
           "options": ["輕輕", "輕輕地", "輕"],
           "correctAnswer": "輕輕地",
-          "explanation": "副詞修飾動詞時，應該用「輕輕地」的形式。"
+          "explanation": "副詞修飾動詞時，應該用「輕輕地」的形式。「輕輕」可單獨使用，但在此句應配合「地」。"
         },
         {
           "questionId": "cw2-2",
-          "question": "媽媽___我講故事。",
+          "question": "媽媽___我講了一個故事。",
           "blank": "___",
           "options": ["給", "向", "替"],
-          "correctAnswer": "向",
-          "explanation": "「向」表示對著某人說話；「給」表示給予；「替」表示代替。"
+          "correctAnswer": "給",
+          "explanation": "「給我講故事」是最自然的表達，「給」表示對象。「向」強調方向性對話對象；「替」表示代替。"
         },
         {
           "questionId": "cw2-3",
@@ -118,10 +118,10 @@
         },
         {
           "questionId": "idiom2-2",
-          "idiom": "神奇",
-          "explanation": "超乎尋常的；具有魔法般的效果。",
-          "example": "這個問號的出現真是___，讓我們開始思考。",
-          "exampleAnswer": "神奇",
+          "idiom": "栩栩如生",
+          "explanation": "形容藝術作品非常逼真，好像活了一樣。",
+          "example": "那朵花的雕刻___，彷彿會開口說話。",
+          "exampleAnswer": "栩栩如生",
           "questionType": "fill"
         },
         {
@@ -164,7 +164,7 @@
           "blank": "___",
           "options": ["飛速", "飛快", "迅速"],
           "correctAnswer": "飛快",
-          "explanation": "「飛快」常用來形容跑動速度；「飛速」用於抽象概念；「迅速」較為正式。"
+          "explanation": "「飛快」常用來形容跑動速度；「飛速」通常用於抽象概念如發展；「迅速」較為正式。"
         },
         {
           "questionId": "cw3-2",
@@ -180,7 +180,7 @@
           "blank": "___",
           "options": ["決定", "決定了", "定了"],
           "correctAnswer": "決定了",
-          "explanation": "完成式應該用「決定了」；「決定」是原形；「定了」不夠正式。"
+          "explanation": "完成式應該用「決定了」；「決定」是原形動詞；「定了」不夠正式。"
         }
       ],
       "idioms": [
@@ -202,10 +202,10 @@
         },
         {
           "questionId": "idiom3-3",
-          "idiom": "因為…所以…",
-          "explanation": "表達原因與結果。",
-          "example": "___兔子太驕傲，___最後輸掉了比賽。",
-          "exampleAnswer": "因為…所以…",
+          "idiom": "驕兵必敗",
+          "explanation": "驕傲自滿的軍隊必定會失敗，比喻自滿會導致失敗。",
+          "example": "兔子因為___，最後輸掉了比賽。",
+          "exampleAnswer": "驕兵必敗",
           "questionType": "fill"
         }
       ],
@@ -217,15 +217,15 @@
           "parts": ["雖然", "烏龜動作慢", "但是", "他堅持不放棄", "終於獲得勝利"],
           "correctOrder": ["雖然", "烏龜動作慢", "但是", "他堅持不放棄", "終於獲得勝利"],
           "correctSentence": "雖然烏龜動作慢，但是他堅持不放棄，終於獲得勝利。",
-          "explanation": "這個句型用來表達尊管有困難，仍然取得成功。"
+          "explanation": "這個句型用來表達儘管有困難，仍然取得成功。"
         },
         {
           "questionId": "sent3-2",
           "pattern": "既…又…",
           "question": "排列順序：既…又…",
-          "parts": ["既", "要", "又要", "又快", "又要有力"],
-          "correctOrder": ["既", "要", "又要", "又快", "又要有力"],
-          "correctSentence": "跑步既要快，又要有力。",
+          "parts": ["既", "要快", "又要", "有力", "跑步需要多方面的能力"],
+          "correctOrder": ["既", "要快", "又要", "有力", "跑步需要多方面的能力"],
+          "correctSentence": "跑步既要快，又要有力，需要多方面的能力。",
           "explanation": "這個句型表達同時具備的兩個條件。"
         }
       ]
@@ -240,7 +240,7 @@
           "blank": "___",
           "options": ["連", "連接", "連在"],
           "correctAnswer": "連在",
-          "explanation": "「連在」表示緊密相連；「連」和「連接」都缺少完整性。"
+          "explanation": "「連在」表示緊密相連；「連」和「連接」在此用法不完整。"
         },
         {
           "questionId": "cw4-2",
@@ -248,7 +248,7 @@
           "blank": "___",
           "options": ["不同", "各不相同", "有不同"],
           "correctAnswer": "不同",
-          "explanation": "「不同」是形容詞，直接修飾名詞；其他選項冗長。"
+          "explanation": "「不同」是形容詞，直接修飾名詞；其他選項顯得冗長。"
         },
         {
           "questionId": "cw4-3",
@@ -316,7 +316,7 @@
           "blank": "___",
           "options": ["跟", "跟隨", "跟著"],
           "correctAnswer": "跟著",
-          "explanation": "「跟著」表示追隨並模仿；「跟」和「跟隨」在此不適當。"
+          "explanation": "「跟著」表示追隨並模仿；「跟」和「跟隨」在此不夠貼切。"
         },
         {
           "questionId": "cw5-2",
@@ -324,7 +324,7 @@
           "blank": "___",
           "options": ["看著", "看", "眼看著"],
           "correctAnswer": "看著",
-          "explanation": "「看著」表示一邊看一邊做其他動作；「看」太簡單；「眼看著」表示眼睜睜看著。"
+          "explanation": "「看著」表示一邊看一邊做其他動作；「看」太簡單；「眼看著」帶有無奈感。"
         },
         {
           "questionId": "cw5-3",
@@ -332,7 +332,7 @@
           "blank": "___",
           "options": ["練習", "實踐", "嘗試"],
           "correctAnswer": "嘗試",
-          "explanation": "「嘗試」強調第一次或多次嘗試；「練習」是重複的訓練；「實踐」強調實行。"
+          "explanation": "「嘗試」強調第一次或多次新的嘗試；「練習」是重複的訓練；「實踐」強調實行計畫。"
         }
       ],
       "idioms": [
@@ -346,10 +346,10 @@
         },
         {
           "questionId": "idiom5-2",
-          "idiom": "勇敢面對",
-          "explanation": "用勇氣去對待困難或挑戰。",
-          "example": "要___每一個學習的挑戰。",
-          "exampleAnswer": "勇敢面對",
+          "idiom": "勇往直前",
+          "explanation": "勇敢地前進，不畏艱難。",
+          "example": "面對困難，要___的精神去克服。",
+          "exampleAnswer": "勇往直前",
           "questionType": "fill"
         },
         {
@@ -422,18 +422,18 @@
         },
         {
           "questionId": "idiom6-2",
-          "idiom": "千里迢迢",
-          "explanation": "形容路途遠遠的，費時勞力。",
+          "idiom": "奔騰不息",
+          "explanation": "形容河水洶湧澎湃，不停流動。",
           "example": "尼羅河___地流向大海。",
-          "exampleAnswer": "千里迢迢",
+          "exampleAnswer": "奔騰不息",
           "questionType": "fill"
         },
         {
           "questionId": "idiom6-3",
-          "idiom": "灌溉農田",
-          "explanation": "用水澆灌農作物。",
-          "example": "這條河___，養育了許多人民。",
-          "exampleAnswer": "灌溉農田",
+          "idiom": "生命之源",
+          "explanation": "比喻最重要、最基本的事物。",
+          "example": "這條河是埃及的___。",
+          "exampleAnswer": "生命之源",
           "questionType": "fill"
         }
       ],
@@ -490,10 +490,10 @@
       "idioms": [
         {
           "questionId": "idiom7-1",
-          "idiom": "生活習性",
-          "explanation": "動物在長期生活中養成的行為方式。",
-          "example": "了解各種動物的___有助於保護它們。",
-          "exampleAnswer": "生活習性",
+          "idiom": "棲息地",
+          "explanation": "動物生活和居住的地方。",
+          "example": "樹林是許多野生動物的___。",
+          "exampleAnswer": "棲息地",
           "questionType": "fill"
         },
         {
@@ -506,10 +506,10 @@
         },
         {
           "questionId": "idiom7-3",
-          "idiom": "棲息",
-          "explanation": "動物停留、居住在某個地方。",
-          "example": "許多動物___在森林裡。",
-          "exampleAnswer": "棲息",
+          "idiom": "自然和諧",
+          "explanation": "大自然中各種生物互相和睦共存。",
+          "example": "樹上的動物形成了___的生態系統。",
+          "exampleAnswer": "自然和諧",
           "questionType": "fill"
         }
       ],
@@ -658,10 +658,10 @@
         },
         {
           "questionId": "idiom9-3",
-          "idiom": "創意",
-          "explanation": "獨特新穎的想法和做法。",
-          "example": "這個作品展現了___的力量。",
-          "exampleAnswer": "創意",
+          "idiom": "妙筆生花",
+          "explanation": "比喻創意獨特，筆下生動逼真。",
+          "example": "這個作品展現了藝術家___的才華。",
+          "exampleAnswer": "妙筆生花",
           "questionType": "fill"
         }
       ],
@@ -734,10 +734,10 @@
         },
         {
           "questionId": "idiom10-3",
-          "idiom": "掌聲代表肯定",
-          "explanation": "通過掌聲表達贊賞和認可。",
-          "example": "___是對表演者最好的鼓勵。",
-          "exampleAnswer": "掌聲代表肯定",
+          "idiom": "聞者動容",
+          "explanation": "聽到或看到的人都被感動了。",
+          "example": "她的勇氣和堅持使得___。",
+          "exampleAnswer": "聞者動容",
           "questionType": "fill"
         }
       ],
@@ -794,17 +794,17 @@
       "idioms": [
         {
           "questionId": "idiom11-1",
-          "idiom": "尋找春天",
-          "explanation": "去發現和體驗春天的美好。",
-          "example": "我們___，感受季節的變化。",
-          "exampleAnswer": "尋找春天",
+          "idiom": "春回大地",
+          "explanation": "春天來臨，大地恢復生機。",
+          "example": "___，萬物復甦。",
+          "exampleAnswer": "春回大地",
           "questionType": "fill"
         },
         {
           "questionId": "idiom11-2",
           "idiom": "春暖花開",
           "explanation": "春天氣候溫暖，花朵盛開，比喻美好時光。",
-          "example": "___的季節，萬物復甦。",
+          "example": "___的季節，我們去郊外尋找春天。",
           "exampleAnswer": "春暖花開",
           "questionType": "fill"
         },
@@ -844,11 +844,11 @@
       "confusingWords": [
         {
           "questionId": "cw12-1",
-          "question": "孩子___純真無邪。",
+          "question": "孩子的心___純真無邪。",
           "blank": "___",
-          "options": ["的心", "們的心", "心"],
-          "correctAnswer": "的心",
-          "explanation": "「孩子的心」是完整的名詞短語；其他選項不夠恰當。"
+          "options": ["是", "都", "們"],
+          "correctAnswer": "是",
+          "explanation": "「孩子的心是純真無邪」才是完整的句子；其他選項不適合。"
         },
         {
           "questionId": "cw12-2",
@@ -863,8 +863,8 @@
           "question": "純真的心靈___被污染。",
           "blank": "___",
           "options": ["不應該", "不要", "不可"],
-          "correctAnswer": "不可",
-          "explanation": "「不可」表示絕對禁止；「不應該」較為溫和；「不要」較直率。"
+          "correctAnswer": "不應該",
+          "explanation": "「不應該」是更適當的表達方式，表示不可以或不該；「不可」較絕對；「不要」較直率。"
         }
       ],
       "idioms": [
@@ -886,10 +886,10 @@
         },
         {
           "questionId": "idiom12-3",
-          "idiom": "珍惜",
-          "explanation": "看重、愛惜，不願失去。",
-          "example": "我們應該___孩子的純真。",
-          "exampleAnswer": "珍惜",
+          "idiom": "一寸光陰一寸金",
+          "explanation": "比喻時間寶貴，不能浪費。",
+          "example": "我們應該___孩子的童年時光。",
+          "exampleAnswer": "一寸光陰一寸金",
           "questionType": "fill"
         }
       ],
